@@ -240,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3364-minimum-positive-sum-subarray](https://github.com/sejallll07/DSA/tree/master/3364-minimum-positive-sum-subarray) |
 | [3379-transformed-array](https://github.com/sejallll07/DSA/tree/master/3379-transformed-array) |
 | [3386-button-with-longest-push-time](https://github.com/sejallll07/DSA/tree/master/3386-button-with-longest-push-time) |
+| [3392-count-subarrays-of-length-three-with-a-condition](https://github.com/sejallll07/DSA/tree/master/3392-count-subarrays-of-length-three-with-a-condition) |
 | [3477-fruits-into-baskets-ii](https://github.com/sejallll07/DSA/tree/master/3477-fruits-into-baskets-ii) |
 | [3483-unique-3-digit-even-numbers](https://github.com/sejallll07/DSA/tree/master/3483-unique-3-digit-even-numbers) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/sejallll07/DSA/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
